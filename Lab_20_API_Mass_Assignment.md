@@ -12,6 +12,9 @@ The checkout API endpoint is vulnerable to mass assignment because it binds inco
 6. Forward the request to complete the purchase at no cost.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+Below is the screenshot confirming the successful exploitation and completion of the lab:
+
+![Completed Lab](images/Lab_20_API_Mass_Assignment/1.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

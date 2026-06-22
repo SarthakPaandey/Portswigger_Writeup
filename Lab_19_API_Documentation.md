@@ -12,6 +12,9 @@ The application exposes interactive Swagger/OpenAPI documentation on a public en
 6. Confirm the request succeeds and deletes the user.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+Below is the screenshot confirming the successful exploitation and completion of the lab:
+
+![Completed Lab](images/Lab_19_API_Documentation/1.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>
