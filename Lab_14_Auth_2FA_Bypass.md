@@ -11,6 +11,26 @@ The application is vulnerable to a 2FA bypass because it assigns a validated ses
 5. Observe that you are granted access to the account dashboard, bypassing the 2FA page.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+After authenticating we find there are 2 pages: “/” and “/my-account?id=wiener”:
+
+
+
+![img](images/Lab_14_Auth_2FA_Bypass/2.png)
+
+
+After logging in as carlos we have to send the security code:
+
+
+
+![img](images/Lab_14_Auth_2FA_Bypass/3.png)
+
+
+We can access / and then click “Home”:
+
+
+
+
+![img](images/Lab_14_Auth_2FA_Bypass/4.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

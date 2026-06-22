@@ -19,6 +19,37 @@ By injecting SQL syntax into the category parameter, an attacker can modify the 
 7. Observe that the response now displays products from all categories, including unreleased products.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+When the buttons are clicked it is filtered by category:
+
+
+
+![img](images/Lab_01_SQLi_Hidden_Data/1.png)
+
+This is done with a GET request:
+
+
+
+![img](images/Lab_01_SQLi_Hidden_Data/2.png)
+
+Using the following payload we get 4 items instead of only 3, because it shows both the released and the hidden one:
+
+```
+/filter?category=Gifts'-- 
+```
+
+
+
+![img](images/Lab_01_SQLi_Hidden_Data/3.png)
+
+To show all values we add OR 1=1 to display all categories:
+
+```
+/filter?category=Gifts'+OR+1=1--
+```
+
+
+
+![img](images/Lab_01_SQLi_Hidden_Data/4.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

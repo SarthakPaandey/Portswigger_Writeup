@@ -13,6 +13,38 @@ The application is vulnerable to authentication bypass because the backend serve
 7. Forward the request to access the admin console.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+After logging in we are assigned a JWT:
+
+
+
+![img](images/Lab_15_JWT_Unverified_Signature/2.png)
+
+
+We can change this JWT in the JSON Web Token extension panel:
+
+
+
+![img](images/Lab_15_JWT_Unverified_Signature/3.png)
+
+
+Getting the JWT:
+
+```
+eyJraWQiOiI0MTZkMDg2Yy00MDdhLTRiYzQtODhhMy00MzAyZTUzMTk1ZTgiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJwb3J0c3dpZ2dlciIsInN1YiI6ImFkbWluaXN0cmF0b3IiLCJleHAiOjE2ODM3ODg2MzR9.qmaz_uqHRR06JTx5vtenCveTPOtzi3mG0X1WMJhnKV3AmzlI3Pjceo3Lldu2oLHcP9SEblyJxJJ5hIO3VVAKzWsWGjNw4aN1vZCBhxzcY-MgxuspBc3XpS1_oMeenFcfEn0I4Jlob_YMrZVqQbdp8i1w_SpYLkMOkDaLlgPZk3TwZa1U005YBhHjQrItMBYWRtQDnP4rYnHkTsgwmWRu8RMCirq9-SS9gczbr2YEENZuPrxWphbYwCSMtivcysFOKXEzCvO7juIKqAfE_WmB6qx41I8Wny-qlkbeU3-9VXyIM8iC6opD6wlUiI9S328bjXN_ZFWsuRdaDVyvE4gRXw
+```
+
+Then I changed the “Location” header to “/admin”:
+
+
+
+![img](images/Lab_15_JWT_Unverified_Signature/4.png)
+
+
+Getting access to the admin panel:
+
+
+
+![img](images/Lab_15_JWT_Unverified_Signature/5.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

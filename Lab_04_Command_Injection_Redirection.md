@@ -20,6 +20,53 @@ By injecting command concatenation syntax, an attacker can redirect command outp
 8. Observe the command output displayed in the response.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+Generated link: https://0a19003c045b2b62809bd0800086001d.web-security-academy.net/
+
+There is a functionality for submitting feedback:
+
+
+
+![img](images/Lab_04_Command_Injection_Redirection/2.png)
+
+And the images are retrieved with a GET request:
+
+
+
+![img](images/Lab_04_Command_Injection_Redirection/3.png)
+
+We need to execute:
+
+```
+whoami > /var/www/images/whoami.txt
+```
+
+I sent the POST request to intruder and set 3 fields to attack in Sniper mode:
+
+
+
+![img](images/Lab_04_Command_Injection_Redirection/4.png)
+
+Then I added 3 payloads:
+
+
+
+![img](images/Lab_04_Command_Injection_Redirection/5.png)
+
+When we add payloads to the field subject the website returns an error:
+
+
+
+![img](images/Lab_04_Command_Injection_Redirection/6.png)
+
+We get the username “peter-5fYwD0” after a GET to "/image?filename=whoami.txt", so the intruder attack worked:
+
+
+
+![img](images/Lab_04_Command_Injection_Redirection/7.png)
+
+
+
+![img](images/Lab_04_Command_Injection_Redirection/8.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

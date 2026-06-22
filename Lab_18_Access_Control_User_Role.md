@@ -12,6 +12,21 @@ The application's authorization model is vulnerable because privilege checks rel
 6. Verify access is allowed and delete the user carlos.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+After logging in we see a redirection where the value of the cookie “Admin” is set to “false”:
+
+
+
+![img](images/Lab_18_Access_Control_User_Role/2.png)
+
+Changing it to “true”, we can see and visit the admin panel to delete the user:
+
+
+
+
+
+
+![img](images/Lab_18_Access_Control_User_Role/3.png)
+![img](images/Lab_18_Access_Control_User_Role/4.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

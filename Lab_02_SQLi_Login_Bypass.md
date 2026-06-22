@@ -18,6 +18,22 @@ By injecting SQL comment characters into the username parameter, an attacker can
 6. Observe that the login completes successfully, granting access to the administrative account.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+The login functionality works with a POST request:
+
+
+
+![img](images/Lab_02_SQLi_Login_Bypass/1.png)
+
+
+Using the following payload in the password field it is possible to login:
+
+```
+'+or'1'='1
+```
+
+
+
+![img](images/Lab_02_SQLi_Login_Bypass/2.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

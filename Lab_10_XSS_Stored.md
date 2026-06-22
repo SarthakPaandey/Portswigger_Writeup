@@ -14,6 +14,18 @@ The application displays saved comments directly inside the HTML structure of th
 6. Observe that the script executes and the alert dialog appears immediately.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+There is a functionality to post comments in each blog post:
+
+
+
+![img](images/Lab_10_XSS_Stored/1.png)
+
+
+If you check the blog post again you see the alert popping:
+
+
+
+![img](images/Lab_10_XSS_Stored/2.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

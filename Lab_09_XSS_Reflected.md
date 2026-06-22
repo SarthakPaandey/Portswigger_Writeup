@@ -15,6 +15,24 @@ By submitting html script tags, the script is rendered and executed in the brows
 5. Observe the browser alert dialog pop up, verifying execution of the script.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+There is a search functionality that takes the user input and uses it to generate the next HTML code:
+
+
+
+
+
+![img](images/Lab_09_XSS_Reflected/1.png)
+![img](images/Lab_09_XSS_Reflected/2.png)
+
+
+Searching “<script>alert(1)</script>” you see the alert popping:
+
+
+
+
+
+![img](images/Lab_09_XSS_Reflected/3.png)
+![img](images/Lab_09_XSS_Reflected/4.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

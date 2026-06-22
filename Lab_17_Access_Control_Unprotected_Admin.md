@@ -11,6 +11,18 @@ The administrator interface is accessible to unauthenticated users because the a
 5. Click delete on the user carlos.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+The admin panel path is in the robots.txt file:
+
+
+
+![img](images/Lab_17_Access_Control_Unprotected_Admin/2.png)
+
+
+You can delete the user from here:
+
+
+
+![img](images/Lab_17_Access_Control_Unprotected_Admin/3.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

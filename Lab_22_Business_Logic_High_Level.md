@@ -12,6 +12,33 @@ The shopping cart logic fails to validate that quantity values are positive inte
 6. Complete the checkout process.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+The POST request generated when the product is added to the cart is:
+
+
+
+![img](images/Lab_22_Business_Logic_High_Level/2.png)
+
+
+
+We can set the quantity to a negative value but we can not purchase it:
+
+
+
+![img](images/Lab_22_Business_Logic_High_Level/2.png)
+
+
+However we can add the item and then a negative number for other product:
+
+
+
+![img](images/Lab_22_Business_Logic_High_Level/3.png)
+
+
+And the item is purchased:
+
+
+
+![img](images/Lab_22_Business_Logic_High_Level/4.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

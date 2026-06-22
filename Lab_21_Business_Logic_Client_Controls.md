@@ -12,6 +12,25 @@ The application's shopping cart module is vulnerable to price manipulation becau
 6. Navigate to the basket page and place the order to purchase the jacket for $0.01.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+When the product is added to the cart, it is possible to change the price parameter:
+
+```
+POST /cart HTTP/2
+...
+
+productId=1&redir=PRODUCT&quantity=1&price=133700
+```
+
+
+
+![img](images/Lab_21_Business_Logic_Client_Controls/2.png)
+
+
+Changing the price to “1337” the price is 13,37 and we can purchase it:
+
+
+
+![img](images/Lab_21_Business_Logic_Client_Controls/3.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

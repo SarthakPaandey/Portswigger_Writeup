@@ -17,6 +17,32 @@ Failed Login Error Responses:
 7. Brute force using the password list to obtain access.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+I send the POST request from the login to Intruder and set the attack type to “Pitchfork” (this was a mistake, to test all usernames and passwords it should be “Cluster bomb”, but it is faster using “Sniper” or “Pitchfork”):
+
+
+
+![img](images/Lab_13_Auth_Username_Enumeration/2.png)
+
+
+Then paste the usernames in the set 1 and passwords in set 2:
+
+
+
+![img](images/Lab_13_Auth_Username_Enumeration/3.png)
+
+
+From the response size we can detect a different response using username “apollo”:
+
+
+
+![img](images/Lab_13_Auth_Username_Enumeration/4.png)
+
+
+With a normal attack setting the username to “apollo” and testing the 100 passwords we get the credentials apollo:batman:
+
+
+
+![img](images/Lab_13_Auth_Username_Enumeration/5.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

